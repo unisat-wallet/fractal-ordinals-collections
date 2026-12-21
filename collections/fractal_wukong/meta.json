@@ -1,9 +1,9 @@
 {
   "description": "Wukongx is a Fractal Bitcoin native asset that includes the Fractal Bitcoin Wukong series NFTs and the Fractal Bitcoin wukongx BRC-20 ordinals.",
   "discord_link": "",
-  "icon": "https://cdn.wukongfb.xyz/image/wukong/small/16d8bf3f3cb7ce3fed0abd1cd23f6035abb8090f.png",
+  "inscription_icon": "73e0c864b7efeefb19d2eab1f80870c19c70eedf5e89f88e97d73a537571099di0",
   "name": "fractal_wukong",
   "slug": "fractal_wukong",
   "twitter_link": "https://x.com/FB_Wukong",
-  "website_link": "https://www.wukongfb.xyz"
+  "website_link": ""
 }
